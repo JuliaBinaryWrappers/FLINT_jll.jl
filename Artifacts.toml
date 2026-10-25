@@ -1,160 +1,160 @@
 [[FLINT]]
 arch = "aarch64"
-git-tree-sha1 = "6d8a1f10e371ec18cac1e0f4b0d0a1ca0d47e1f3"
+git-tree-sha1 = "94e2c1a808c4c7af04e6153d4676d3d6c1907121"
 os = "macos"
 
     [[FLINT.download]]
-    sha256 = "2014a158429cc3d8600f366029e0c0491250f044654028b2837fcd7ac4e41ddc"
-    url = "https://github.com/JuliaBinaryWrappers/FLINT_jll.jl/releases/download/FLINT-v301.600.0+0/FLINT.v301.600.0.aarch64-apple-darwin.tar.gz"
+    sha256 = "fe331ee5c48433867ec3d69b051bea1a23237de4ed95e164a650d35ecb354ecc"
+    url = "https://github.com/JuliaBinaryWrappers/FLINT_jll.jl/releases/download/FLINT-v301.600.1+0/FLINT.v301.600.1.aarch64-apple-darwin.tar.gz"
 [[FLINT]]
 arch = "aarch64"
-git-tree-sha1 = "d510b5542487c4819ca0a149c8e9a8f8141df98a"
+git-tree-sha1 = "13f4c0a7b415fcb7f937e401bff6a09c249b55dd"
 libc = "glibc"
 os = "linux"
 
     [[FLINT.download]]
-    sha256 = "55d7ce11cdd075a17dceb93f4648b91fd24b6731f0feb4d77483771176c6e805"
-    url = "https://github.com/JuliaBinaryWrappers/FLINT_jll.jl/releases/download/FLINT-v301.600.0+0/FLINT.v301.600.0.aarch64-linux-gnu.tar.gz"
+    sha256 = "4415105c5fb3c6e8f2e163d4360e91e734ba8043adedd1cc87bbf9ab89ce5b16"
+    url = "https://github.com/JuliaBinaryWrappers/FLINT_jll.jl/releases/download/FLINT-v301.600.1+0/FLINT.v301.600.1.aarch64-linux-gnu.tar.gz"
 [[FLINT]]
 arch = "aarch64"
-git-tree-sha1 = "44bf6d69f334b9dd23eb0a3fa3ba2ed125c76bba"
+git-tree-sha1 = "2f80e89a192cdbcecb8ac0c5b54be60431dbf7b7"
 libc = "musl"
 os = "linux"
 
     [[FLINT.download]]
-    sha256 = "eafb2c5e35a3b9e7d97cc6cd8822ee0a6b2cfee51399e1e3f1849bb898393973"
-    url = "https://github.com/JuliaBinaryWrappers/FLINT_jll.jl/releases/download/FLINT-v301.600.0+0/FLINT.v301.600.0.aarch64-linux-musl.tar.gz"
+    sha256 = "97ef63c3263590807c446cac7c1bcef48144a6728cee8ff4dd70d368a09e7e02"
+    url = "https://github.com/JuliaBinaryWrappers/FLINT_jll.jl/releases/download/FLINT-v301.600.1+0/FLINT.v301.600.1.aarch64-linux-musl.tar.gz"
 [[FLINT]]
 arch = "aarch64"
-git-tree-sha1 = "46b087d43280bcd1facc578780ba33d243f1ef83"
+git-tree-sha1 = "9f05cb2f17e7e923e9ef29333e1057b89bd021d1"
 os = "freebsd"
 
     [[FLINT.download]]
-    sha256 = "d8c268171edb9cfc8be96992c4b6de770f56b9afc2f25b7f2a400b54f4bf17f4"
-    url = "https://github.com/JuliaBinaryWrappers/FLINT_jll.jl/releases/download/FLINT-v301.600.0+0/FLINT.v301.600.0.aarch64-unknown-freebsd.tar.gz"
+    sha256 = "61120b24fbe089f0f3bde1cb67e9db2055614298fc7df60a093a99c2e42a92bf"
+    url = "https://github.com/JuliaBinaryWrappers/FLINT_jll.jl/releases/download/FLINT-v301.600.1+0/FLINT.v301.600.1.aarch64-unknown-freebsd.tar.gz"
 [[FLINT]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "17844207ef07b0d1393572550cadc58f774ece39"
+git-tree-sha1 = "06ec83f25a97b41fa53fdc2df86b2344f5c6de5f"
 libc = "glibc"
 os = "linux"
 
     [[FLINT.download]]
-    sha256 = "193e23fe4821fb86c62e341eccb3e6cd3e46e1531319b45435a6994fc88d6489"
-    url = "https://github.com/JuliaBinaryWrappers/FLINT_jll.jl/releases/download/FLINT-v301.600.0+0/FLINT.v301.600.0.armv6l-linux-gnueabihf.tar.gz"
+    sha256 = "a51e92f40bb61a8cb6a8c56d81111f6073f36c7ee9ee1720874e4e165ec81747"
+    url = "https://github.com/JuliaBinaryWrappers/FLINT_jll.jl/releases/download/FLINT-v301.600.1+0/FLINT.v301.600.1.armv6l-linux-gnueabihf.tar.gz"
 [[FLINT]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "66c4f78f8c31c94ddb53054bd08c811d89446d0f"
+git-tree-sha1 = "2f9b467e1c2bee68fcbed3fd5e7c2d3cb520addd"
 libc = "musl"
 os = "linux"
 
     [[FLINT.download]]
-    sha256 = "31e43986d691465cd950102b572b0766fbab7419b156acd062c34ff83a1ec35c"
-    url = "https://github.com/JuliaBinaryWrappers/FLINT_jll.jl/releases/download/FLINT-v301.600.0+0/FLINT.v301.600.0.armv6l-linux-musleabihf.tar.gz"
+    sha256 = "56e81d26cf35ff13e5a136f889dad1ceb0bb0f933955d390e8ea71ebfee99055"
+    url = "https://github.com/JuliaBinaryWrappers/FLINT_jll.jl/releases/download/FLINT-v301.600.1+0/FLINT.v301.600.1.armv6l-linux-musleabihf.tar.gz"
 [[FLINT]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "64857ec5584f427bb197b785cf8f53853ee6c477"
+git-tree-sha1 = "f194b2b32aad40f15738f54b7988e700dd473da7"
 libc = "glibc"
 os = "linux"
 
     [[FLINT.download]]
-    sha256 = "2262363c0a8f2694d9dc7a6a9629f958500618bb18018e035800434043f8074e"
-    url = "https://github.com/JuliaBinaryWrappers/FLINT_jll.jl/releases/download/FLINT-v301.600.0+0/FLINT.v301.600.0.armv7l-linux-gnueabihf.tar.gz"
+    sha256 = "5f1a0aa7c2e1c0208c44124766cf190c9f5aca76078ed12839f6ac0c8df78e91"
+    url = "https://github.com/JuliaBinaryWrappers/FLINT_jll.jl/releases/download/FLINT-v301.600.1+0/FLINT.v301.600.1.armv7l-linux-gnueabihf.tar.gz"
 [[FLINT]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "eb8d10e9670ee7fec47f32a92e7b034edb0a89ae"
+git-tree-sha1 = "02f92c654cdec3e136cde9d661edc10b20dd8833"
 libc = "musl"
 os = "linux"
 
     [[FLINT.download]]
-    sha256 = "2aeca4d107ffd2142df93fa564f4a64ca5b438aad57ca036c8823befb22e3cd7"
-    url = "https://github.com/JuliaBinaryWrappers/FLINT_jll.jl/releases/download/FLINT-v301.600.0+0/FLINT.v301.600.0.armv7l-linux-musleabihf.tar.gz"
+    sha256 = "10c62014de5a771e1db0c0763d94712ed87c910f2106b342c951887a0f1a24bd"
+    url = "https://github.com/JuliaBinaryWrappers/FLINT_jll.jl/releases/download/FLINT-v301.600.1+0/FLINT.v301.600.1.armv7l-linux-musleabihf.tar.gz"
 [[FLINT]]
 arch = "i686"
-git-tree-sha1 = "1eabec754e96d002799277b0251902109af9e7d4"
+git-tree-sha1 = "0edab6fb1fbf5b73c5adb1d45620ed4799e27b7f"
 libc = "glibc"
 os = "linux"
 
     [[FLINT.download]]
-    sha256 = "fbd9a847d0b36365e6bd1865fba1c5caf91730311503b055e32468c85036cebd"
-    url = "https://github.com/JuliaBinaryWrappers/FLINT_jll.jl/releases/download/FLINT-v301.600.0+0/FLINT.v301.600.0.i686-linux-gnu.tar.gz"
+    sha256 = "1e36d46656185f6ba2f2ca4c4946f54481fdb78eb167398e6192e9c4ab54e616"
+    url = "https://github.com/JuliaBinaryWrappers/FLINT_jll.jl/releases/download/FLINT-v301.600.1+0/FLINT.v301.600.1.i686-linux-gnu.tar.gz"
 [[FLINT]]
 arch = "i686"
-git-tree-sha1 = "5e32c5b000f68443a1607a53847d343947ec330c"
+git-tree-sha1 = "4753928a90ad862be7d487b686d7b2742dfc6b2b"
 libc = "musl"
 os = "linux"
 
     [[FLINT.download]]
-    sha256 = "02b1a239b53a322978d7601b06755fc779a7f4f05297c14e747e75d6deedd006"
-    url = "https://github.com/JuliaBinaryWrappers/FLINT_jll.jl/releases/download/FLINT-v301.600.0+0/FLINT.v301.600.0.i686-linux-musl.tar.gz"
+    sha256 = "5497eecb70ed4c536cd53b349154cc93e8bdfbaf39ce5ed0271b0930c70f64c7"
+    url = "https://github.com/JuliaBinaryWrappers/FLINT_jll.jl/releases/download/FLINT-v301.600.1+0/FLINT.v301.600.1.i686-linux-musl.tar.gz"
 [[FLINT]]
 arch = "i686"
-git-tree-sha1 = "800b16bc71594fc4f9fe531c2787d18c7ac6edbc"
+git-tree-sha1 = "108c1bbcd3ba10e847063936c336c97530aab20e"
 os = "windows"
 
     [[FLINT.download]]
-    sha256 = "0ec976808a71ee8ea56a88b17623e3653a5bfbfc171776e51af7aadc687a72d6"
-    url = "https://github.com/JuliaBinaryWrappers/FLINT_jll.jl/releases/download/FLINT-v301.600.0+0/FLINT.v301.600.0.i686-w64-mingw32.tar.gz"
+    sha256 = "ba746ca11a4cd843a3917b91e0f3821b4a6b49603ddf5a9874bf740f076a6f1d"
+    url = "https://github.com/JuliaBinaryWrappers/FLINT_jll.jl/releases/download/FLINT-v301.600.1+0/FLINT.v301.600.1.i686-w64-mingw32.tar.gz"
 [[FLINT]]
 arch = "powerpc64le"
-git-tree-sha1 = "3bb38b0c73efb4be23663835ea6561ecbb006bf8"
+git-tree-sha1 = "2f68741bf1b219ff79cfd20870dde1bd79261325"
 libc = "glibc"
 os = "linux"
 
     [[FLINT.download]]
-    sha256 = "a87ff029826645b18f766d77cc02630c19e3e8b6e45efb788f324e4804f2352c"
-    url = "https://github.com/JuliaBinaryWrappers/FLINT_jll.jl/releases/download/FLINT-v301.600.0+0/FLINT.v301.600.0.powerpc64le-linux-gnu.tar.gz"
+    sha256 = "e134a090b9dd58a5beb1072d8e75342edc8dfce7e4e970c736a238e0224e243e"
+    url = "https://github.com/JuliaBinaryWrappers/FLINT_jll.jl/releases/download/FLINT-v301.600.1+0/FLINT.v301.600.1.powerpc64le-linux-gnu.tar.gz"
 [[FLINT]]
 arch = "riscv64"
-git-tree-sha1 = "3703c01de66558415eb2f59b6c0b02f841ab69df"
+git-tree-sha1 = "b3a9d17ce5426de54241de25081f5a929e0cf504"
 libc = "glibc"
 os = "linux"
 
     [[FLINT.download]]
-    sha256 = "c95daba579277b2ca922eb1ace5e0dda103f85749e55785963bbb3594ffe84ec"
-    url = "https://github.com/JuliaBinaryWrappers/FLINT_jll.jl/releases/download/FLINT-v301.600.0+0/FLINT.v301.600.0.riscv64-linux-gnu.tar.gz"
+    sha256 = "61ba1507048f4ad2a7137ccb441eb0096ce4feed5d38f6222451ff76d035344f"
+    url = "https://github.com/JuliaBinaryWrappers/FLINT_jll.jl/releases/download/FLINT-v301.600.1+0/FLINT.v301.600.1.riscv64-linux-gnu.tar.gz"
 [[FLINT]]
 arch = "x86_64"
-git-tree-sha1 = "412190ead26f02357c6f26f6aaed2e9faf91ec78"
+git-tree-sha1 = "c680b2d16473cf89ced8701adc5d788dd62776c0"
 os = "macos"
 
     [[FLINT.download]]
-    sha256 = "200203792934b47dc6f0d0f566896294fbd1a5d60f7e3469e7d7680f797887e4"
-    url = "https://github.com/JuliaBinaryWrappers/FLINT_jll.jl/releases/download/FLINT-v301.600.0+0/FLINT.v301.600.0.x86_64-apple-darwin.tar.gz"
+    sha256 = "d76f847f4f160bd61b41a53e9f211a5c7cde49dddfe94f98d65cb7230e95d59c"
+    url = "https://github.com/JuliaBinaryWrappers/FLINT_jll.jl/releases/download/FLINT-v301.600.1+0/FLINT.v301.600.1.x86_64-apple-darwin.tar.gz"
 [[FLINT]]
 arch = "x86_64"
-git-tree-sha1 = "d6b8593013c45bb7462990264c22bc68169e8108"
+git-tree-sha1 = "1004212a1dc85a02763da8aaba196ba56d452098"
 libc = "glibc"
 os = "linux"
 
     [[FLINT.download]]
-    sha256 = "138aadfa9b7feb1cf702ecbd3c4ed90a7d097e42ff9ed74b935f507572b1fa33"
-    url = "https://github.com/JuliaBinaryWrappers/FLINT_jll.jl/releases/download/FLINT-v301.600.0+0/FLINT.v301.600.0.x86_64-linux-gnu.tar.gz"
+    sha256 = "ae70237cce90e19430534d0c608d779c746d9d263cd919475fa8d39317657167"
+    url = "https://github.com/JuliaBinaryWrappers/FLINT_jll.jl/releases/download/FLINT-v301.600.1+0/FLINT.v301.600.1.x86_64-linux-gnu.tar.gz"
 [[FLINT]]
 arch = "x86_64"
-git-tree-sha1 = "fa93980f64e84c36e22f067653a8abfb3f5c6662"
+git-tree-sha1 = "40aa4396d1b47550cd00c64a13affc22b96b015e"
 libc = "musl"
 os = "linux"
 
     [[FLINT.download]]
-    sha256 = "eb15610ac1cc6664ab58c6b6265814bdc724adfb744714dd29b28e7647198536"
-    url = "https://github.com/JuliaBinaryWrappers/FLINT_jll.jl/releases/download/FLINT-v301.600.0+0/FLINT.v301.600.0.x86_64-linux-musl.tar.gz"
+    sha256 = "193b7bd73394f3b8082efe9fc10ba576ecec5c8cfa820feb8d004e2b1375a503"
+    url = "https://github.com/JuliaBinaryWrappers/FLINT_jll.jl/releases/download/FLINT-v301.600.1+0/FLINT.v301.600.1.x86_64-linux-musl.tar.gz"
 [[FLINT]]
 arch = "x86_64"
-git-tree-sha1 = "6dc885deeffa4a3af6313e3ceb55db91a264dbc1"
+git-tree-sha1 = "79f0d851342cdbf159e85fa6d3203527e0f2314a"
 os = "freebsd"
 
     [[FLINT.download]]
-    sha256 = "6ab862aa97963980bec8f087512991d1ee53fc641adfea05b8795c97317c4313"
-    url = "https://github.com/JuliaBinaryWrappers/FLINT_jll.jl/releases/download/FLINT-v301.600.0+0/FLINT.v301.600.0.x86_64-unknown-freebsd.tar.gz"
+    sha256 = "a8a3e0056b86e48cf6da425452d8a2ce99501f1a49cf6b2bb1de45bff3134db6"
+    url = "https://github.com/JuliaBinaryWrappers/FLINT_jll.jl/releases/download/FLINT-v301.600.1+0/FLINT.v301.600.1.x86_64-unknown-freebsd.tar.gz"
 [[FLINT]]
 arch = "x86_64"
-git-tree-sha1 = "349210c319a7ad3e3de041d84b16b9ae1ce73155"
+git-tree-sha1 = "b8e9a72afe9a9de2436dc53f02a9c01baf897be6"
 os = "windows"
 
     [[FLINT.download]]
-    sha256 = "e4634eb4bb8362a35073f27861d6c2ef8ed21cdfc2d86aad6be6f87cbe9a53cf"
-    url = "https://github.com/JuliaBinaryWrappers/FLINT_jll.jl/releases/download/FLINT-v301.600.0+0/FLINT.v301.600.0.x86_64-w64-mingw32.tar.gz"
+    sha256 = "65028a938a22124f9f1caa6db2dc993191d0ffb7b05d61a12deeea379efedaa6"
+    url = "https://github.com/JuliaBinaryWrappers/FLINT_jll.jl/releases/download/FLINT-v301.600.1+0/FLINT.v301.600.1.x86_64-w64-mingw32.tar.gz"
